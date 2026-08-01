@@ -1,0 +1,19 @@
+[
+  {"query": "How do I create a list without using a for loop and append?", "relevant_doc": "python_basics.txt", "must_contain": "list comprehension"},
+  {"query": "What does the self keyword mean inside a class?", "relevant_doc": "python_basics.txt", "must_contain": "self"},
+  {"query": "How can I clean up resources even if an error happens?", "relevant_doc": "python_basics.txt", "must_contain": "finally"},
+  {"query": "What is a clean way to change a function's behavior without editing it?", "relevant_doc": "python_basics.txt", "must_contain": "decorator"},
+  {"query": "What happens if my function doesn't have a return statement?", "relevant_doc": "python_basics.txt", "must_contain": "None"},
+
+  {"query": "Why does my model do great on training data but badly on new data?", "relevant_doc": "ml_fundamentals.txt", "must_contain": "overfit"},
+  {"query": "How do I fairly test my model's performance using limited data?", "relevant_doc": "ml_fundamentals.txt", "must_contain": "cross validation"},
+  {"query": "What technique shrinks weights to fight overfitting?", "relevant_doc": "ml_fundamentals.txt", "must_contain": "regularization"},
+  {"query": "Which metric should I use if my dataset has way more negatives than positives?", "relevant_doc": "ml_fundamentals.txt", "must_contain": "F1"},
+  {"query": "How are the weights in a network actually updated during training?", "relevant_doc": "ml_fundamentals.txt", "must_contain": "backpropagation"},
+
+  {"query": "Can a distributed system guarantee both instant consistency and 100 percent uptime during a network split?", "relevant_doc": "distributed_systems.txt", "must_contain": "CAP theorem"},
+  {"query": "How does a leader get elected in a distributed system?", "relevant_doc": "distributed_systems.txt", "must_contain": "Raft"},
+  {"query": "What's a technique to split a huge database across many machines?", "relevant_doc": "distributed_systems.txt", "must_contain": "Sharding"},
+  {"query": "How do backend services avoid getting overwhelmed by traffic spikes?", "relevant_doc": "distributed_systems.txt", "must_contain": "Load balancing"},
+  {"query": "Why is it safe to retry a failed network request in some systems but not others?", "relevant_doc": "distributed_systems.txt", "must_contain": "Idempotency"}
+]

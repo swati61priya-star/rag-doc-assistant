@@ -1,0 +1,13 @@
+The CAP theorem states that a distributed data store can only provide two out of three guarantees at the same time: consistency, availability, and partition tolerance. Consistency means every read receives the most recent write. Availability means every request receives a non error response. Partition tolerance means the system continues to operate despite network failures between nodes.
+
+Consensus algorithms allow a group of distributed nodes to agree on a single value even in the presence of failures. Raft is a consensus algorithm designed to be more understandable than Paxos while providing equivalent guarantees. In Raft, one node acts as the leader and is responsible for handling client requests and replicating log entries to follower nodes.
+
+Data replication involves keeping copies of the same data on multiple nodes to improve availability and fault tolerance. In synchronous replication, a write is only acknowledged once all replicas confirm it, which increases consistency but can add latency. In asynchronous replication, a write is acknowledged before all replicas confirm it, which improves speed but risks data loss during a failure.
+
+Sharding, also called horizontal partitioning, is a technique used to split a large dataset across multiple database servers based on a shard key. Sharding allows a system to scale horizontally by distributing storage and query load across many machines instead of relying on a single powerful server. Choosing a good shard key is critical to avoid hotspots where one shard receives disproportionately more traffic.
+
+Load balancing distributes incoming network traffic across multiple backend servers to ensure no single server becomes overwhelmed. Common load balancing algorithms include round robin, least connections, and weighted response time. Health checks are used by load balancers to detect and route traffic away from unhealthy servers.
+
+Message queues enable asynchronous communication between distributed services by allowing a producer to send a message that a consumer processes independently. This decouples services so that a slow or failing consumer does not directly block the producer. Popular message queue systems include Kafka, RabbitMQ, and Amazon SQS.
+
+Idempotency in distributed systems refers to the property where performing an operation multiple times produces the same result as performing it once. This is important for handling retries safely, since network failures can cause a client to send the same request more than once without knowing whether the first attempt succeeded.

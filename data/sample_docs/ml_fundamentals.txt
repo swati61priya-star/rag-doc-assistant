@@ -1,0 +1,13 @@
+Supervised learning is a type of machine learning where a model is trained on labeled data, meaning each training example includes both the input features and the correct output. The goal of supervised learning is to learn a mapping function that can predict the output for new, unseen inputs. Common supervised learning tasks include classification and regression.
+
+Overfitting occurs when a machine learning model learns the training data too well, including its noise and outliers, resulting in poor performance on new data. A model that overfits typically has very low training error but high validation or test error. Overfitting is more likely to happen when a model is too complex relative to the amount of training data available.
+
+Cross validation is a technique used to evaluate how well a machine learning model generalizes to an independent dataset. In k fold cross validation, the training data is split into k equally sized folds. The model is trained on k minus one folds and validated on the remaining fold, and this process is repeated k times so that every fold is used for validation exactly once.
+
+Neural networks are computational models inspired by the structure of biological brains. A neural network consists of layers of interconnected nodes, or neurons, where each connection has an associated weight. During training, these weights are adjusted using an algorithm called backpropagation, which calculates the gradient of the loss function with respect to each weight.
+
+Regularization refers to techniques used to reduce overfitting in machine learning models by adding a penalty term to the loss function. L1 regularization, also known as Lasso, tends to produce sparse models by driving some weights to exactly zero. L2 regularization, also known as Ridge, shrinks weights toward zero but rarely to exactly zero.
+
+Feature engineering is the process of using domain knowledge to create new input features that help a machine learning model perform better. This can include creating interaction terms between existing features, encoding categorical variables, scaling numerical features, or extracting information from dates and text. Good feature engineering often has a bigger impact on model performance than the choice of algorithm itself.
+
+Evaluation metrics for classification models include accuracy, precision, recall, and F1 score. Precision measures the proportion of positive predictions that were actually correct, while recall measures the proportion of actual positives that were correctly identified. The F1 score is the harmonic mean of precision and recall, and it is especially useful when dealing with imbalanced datasets.

@@ -1,0 +1,5 @@
+sentence-transformers==3.0.1
+numpy==1.26.4
+streamlit==1.37.0
+matplotlib==3.9.0
+anthropic==0.34.2

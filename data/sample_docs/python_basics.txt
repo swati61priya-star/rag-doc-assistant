@@ -1,0 +1,13 @@
+Variables in Python are created the moment you assign a value to them. Python is dynamically typed, which means you do not need to declare the type of a variable before using it. A variable name can contain letters, digits, and underscores, but it cannot start with a digit.
+
+Functions in Python are defined using the def keyword followed by the function name and parentheses. Functions can accept default arguments, keyword arguments, and variable-length arguments using *args and **kwargs. A function that does not explicitly return a value returns None by default.
+
+Loops in Python come in two main forms: the for loop and the while loop. The for loop is typically used to iterate over a sequence such as a list, tuple, or string. The while loop repeats a block of code as long as a given condition remains true. The break statement exits a loop early, while continue skips to the next iteration.
+
+Object oriented programming in Python is built around classes and objects. A class is defined using the class keyword and acts as a blueprint for creating objects. Every method inside a class takes self as its first parameter, which refers to the instance calling the method. Inheritance allows a class to reuse and extend the behavior of another class.
+
+Decorators in Python are a way to modify the behavior of a function or method without changing its source code. A decorator is itself a function that takes another function as an argument and returns a new function. The @ symbol is used to apply a decorator to a function definition. Common built in decorators include @staticmethod, @classmethod, and @property.
+
+List comprehensions provide a concise way to create lists in Python. The basic syntax is a single line expression followed by a for clause and an optional if clause. List comprehensions are generally faster than using a for loop with append because they are optimized internally by the Python interpreter.
+
+Exception handling in Python is done using try, except, else, and finally blocks. Code that might raise an error is placed inside the try block. The except block catches and handles specific exceptions. The finally block always executes, regardless of whether an exception occurred, making it useful for cleanup operations like closing files.
