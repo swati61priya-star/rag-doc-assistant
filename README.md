@@ -1,5 +1,5 @@
 # RAG Document Assistant — Hybrid Retrieval + Cross-Encoder Reranking
-
+🔗 **[Live Demo](https://rag-doc-assistant48.streamlit.app)** — try it yourself, no setup needed
 A Retrieval-Augmented Generation (RAG) system that answers questions over a document corpus,
 built to measure and prove a real improvement in retrieval quality — not just wire an LLM to a vector store.
 
